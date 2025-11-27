@@ -1,0 +1,124 @@
+I want you to generate a complete, fully finished, modern, responsive personal portfolio website for me.
+I am a Full Stack Developer with skills in
+
+ASP.NET Core / .NET Framework
+
+C#
+
+Entity Framework
+
+MVC
+
+Web API
+
+SQL Server
+
+Java
+
+Flutter (Android/iOS mobile apps)
+
+WordPress CMS (themes, plugins, full websites)
+
+Frontend: HTML, CSS, JavaScript, Bootstrap, jQuery
+
+Cloud: Azure
+
+Tools: GitHub, Postman, VS Code, Visual Studio
+
+🔥 REQUIREMENTS FOR PORTFOLIO
+
+You must generate complete project code, not snippets.
+
+Your output should be a fully coded portfolio website with the following pages/sections:
+
+Hero Section
+
+My name: AA Joyland
+
+Title: Full Stack Developer | Mobile App Developer | CMS Specialist
+
+Background animation / gradient / abstract shapes
+
+A CTA button: “Hire Me” (scrolls to Contact section)
+
+About Me Section
+
+Professional biography
+
+My experience & what I do
+
+My development philosophy
+
+Skills Section
+
+Beautiful skill cards
+
+Icons for each skill
+
+Skills grouped: Backend, Frontend, Mobile, CMS, Database, Tools
+
+Provide progress bars or badges
+
+Projects Section
+
+Display at least 6 attractive project cards
+
+Each project: Image, Title, Description, Tech Stack, Demo Link, GitHub Link
+
+Sample projects can be fictional but should match my tech stack
+
+Services Section
+
+.NET Full Stack Development
+
+Java Development
+
+Flutter App Development
+
+WordPress CMS Sites
+
+API Development & Integrations
+
+UI/UX & Modern Frontend Development
+
+Contact Section
+
+Contact form (Name, Email, Message)
+
+No backend required—use email link or Formspree
+
+Also list my fictional contact details
+
+Footer
+
+Social icons (LinkedIn, GitHub, Email)
+
+Copyright
+
+🎨 DESIGN REQUIREMENTS
+
+Fully responsive (mobile-first)
+
+Modern UI design
+
+Use React or HTML + TailwindCSS (your choice, but full project must be generated)
+
+Smooth animations (AOS or CSS transitions)
+
+Clean typography
+
+Include placeholder images if needed
+
+🧩 PROJECT DELIVERY REQUIREMENTS
+
+You must output:
+
+✔ A complete folder structure
+✔ 100% ready-to-run code
+✔ All CSS, JS, images, components
+✔ No TODOs, no missing parts
+✔ Generate finished portfolio without requiring me to edit anything
+
+This should be a professional, real-world portfolio, production-ready.
+
+Generate the full project now.
