@@ -17,15 +17,15 @@ export default function Footer() {
           </div>
 
           <div className="flex items-center gap-4">
-            <a href="#" className="p-2 rounded-full bg-secondary/50 text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all">
+           {/* <a href="#" className="p-2 rounded-full bg-secondary/50 text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all">
               <Github className="w-5 h-5" />
-            </a>
-            <a href="#" className="p-2 rounded-full bg-secondary/50 text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all">
+            </a>*/}
+            <a href="https://www.linkedin.com/in/anas-younus-a078b2138/" className="p-2 rounded-full bg-secondary/50 text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all">
               <Linkedin className="w-5 h-5" />
             </a>
-            <a href="#" className="p-2 rounded-full bg-secondary/50 text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all">
+           {/*  <a href="#" className="p-2 rounded-full bg-secondary/50 text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all">
               <Twitter className="w-5 h-5" />
-            </a>
+            </a>*/}
             <a href={`mailto:${personalInfo.email}`} className="p-2 rounded-full bg-secondary/50 text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all">
               <Mail className="w-5 h-5" />
             </a>

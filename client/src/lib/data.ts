@@ -19,13 +19,13 @@ import project5 from "@assets/generated_images/health_tracking_mobile_app_mockup
 import project6 from "@assets/generated_images/api_developer_portal_mockup.png";
 
 export const personalInfo = {
-  name: "AA Joyland",
+  name: "Anas Younus",
   title: "Full Stack Developer | Mobile App Developer | CMS Specialist",
   bio: "I am a passionate Full Stack Developer with extensive experience in building robust web and mobile applications. With a deep understanding of both backend and frontend technologies, I craft seamless digital experiences that solve real-world problems. My philosophy revolves around writing clean, maintainable code and designing intuitive user interfaces.",
   experience: "Over the years, I have delivered diverse projects ranging from enterprise-level ASP.NET Core applications to cross-platform Flutter mobile apps. I specialize in architecting scalable solutions and integrating complex systems.",
-  email: "contact@joyland.dev",
-  phone: "+1 (555) 123-4567",
-  location: "New York, USA"
+  email: "anas_younus@hotmail.com",
+  phone: "+92 3473669203",
+  location: "Karachi, Pakistan"
 };
 
 export const skills = [

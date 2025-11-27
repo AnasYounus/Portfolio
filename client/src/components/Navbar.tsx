@@ -34,7 +34,7 @@ export default function Navbar() {
         {/* Logo */}
         <a href="#home" className="text-2xl font-display font-bold text-primary flex items-center gap-2">
           <Code2 className="w-8 h-8" />
-          <span>AA Joyland</span>
+          <span>Anas Younus</span>
         </a>
 
         {/* Desktop Nav */}

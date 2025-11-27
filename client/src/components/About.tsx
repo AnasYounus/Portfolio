@@ -3,6 +3,7 @@ import { personalInfo } from "@/lib/data";
 import { Card, CardContent } from "@/components/ui/card";
 import { CheckCircle2 } from "lucide-react";
 
+
 export default function About() {
   const philosophyPoints = [
     "Clean, maintainable code architecture",
@@ -55,9 +56,11 @@ export default function About() {
               <div className="absolute inset-0 bg-gradient-to-tr from-primary to-accent opacity-20 blur-3xl rounded-full" />
               <Card className="glass-panel border-primary/10 relative overflow-hidden">
                 <CardContent className="p-8 flex flex-col items-center text-center space-y-6">
+                  {/* Profile Image Circle */}
                   <div className="w-32 h-32 rounded-full bg-gradient-to-br from-primary to-accent p-1">
-                    <div className="w-full h-full rounded-full bg-background flex items-center justify-center text-4xl font-bold text-primary">
-                      AA
+                    <div className="w-full h-full rounded-full overflow-hidden bg-background">
+                      <img 
+                      src="/profile.jpg" className="w-full h-full object-cover" />
                     </div>
                   </div>
                   

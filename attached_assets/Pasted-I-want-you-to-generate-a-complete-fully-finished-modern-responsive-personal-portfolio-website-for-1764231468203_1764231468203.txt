@@ -33,7 +33,7 @@ Your output should be a fully coded portfolio website with the following pages/s
 
 Hero Section
 
-My name: AA Joyland
+My name: Anas Younus
 
 Title: Full Stack Developer | Mobile App Developer | CMS Specialist
 
